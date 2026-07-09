@@ -1,0 +1,21 @@
+{
+  "name": "credit-engine-ui",
+  "version": "2.0.0",
+  "private": false,
+  "scripts": {
+    "start": "serve -s dist -p $PORT",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "react": "^18.3.1",
+    "serve": "^14.2.0",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.21"
+  }
+}

@@ -1,0 +1,15 @@
+---
+applications:
+  - name: credit-backend
+    memory: 1G
+    instances: 1
+    path: target/credit-engine-2.0.0.jar
+    buildpacks:
+      - java_buildpack_offline
+    routes:
+      - route: credit-backend.pve-tp-apps.acc.broadcom.net
+      - route: credit-backend.apps.internal
+    services:
+    - rmq-cluster
+    - postgres-svc
+    - gemfire-svc

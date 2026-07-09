@@ -1,0 +1,14 @@
+applications:
+  - name: credit-engine
+    memory: 512M
+    disk_quota: 1G
+    instances: 2
+    buildpacks:
+      - nodejs_buildpack
+    routes:
+    - route: credit-engine.pve-tp-apps.acc.broadcom.net
+    path: .
+    command: npm run build && npm start
+    env:
+      NPM_CONFIG_PRODUCTION: false
+      VITE_BACKEND_URL: http://credit-backend.pve-tp-apps.acc.broadcom.net

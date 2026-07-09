@@ -1,0 +1,15 @@
+applications:
+  - name: react-frontend-app
+    memory: 512M
+    disk_quota: 1G
+    instances: 2
+    buildpacks:
+#      - nodejs_buildpack
+       - staticfile_buildpack
+    path: package/dist
+#    command: npm install --include=dev && vite --host 0.0.0.0 --port $PORT
+    command: npm run build && npm start
+    env:
+      NPM_CONFIG_PRODUCTION: false
+      VITE_BACKEND_URL: http://credit-backend.tpcf-apps.cloud.vmw
+#      VITE_BACKEND_URL: http://credit-backend.apps.internal:8080
