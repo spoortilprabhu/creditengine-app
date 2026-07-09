@@ -16,7 +16,7 @@ Monitors the technical internals of the platform. Can watch the end-to-end loan 
 
 Each customer logs in with their own CRN and sees only their personal data — no access to other customers. Can view their full profile including credit score on the Experian 0–999 ring, employment and income details, and complete loan history with decision outcomes and debt-to-income ratios. Can update their own email and phone number, which writes through to PostgreSQL and refreshes the GemFire cache automatically. Has a Loan Calculator that simulates whether a specific loan type and amount would be approved, rejected or sent for review — showing the projected score, each scoring factor's contribution, and improvement tips — without submitting a real application or affecting their score. Also has access to GWEN for personalised advice on improving their score, understanding UK credit agencies, mortgage readiness and credit repair.
 
-## **Flow Diagram**  ![][image1]
+## **Flow Diagram**  ![](./images/Image1)
 
 ## **Project Structure**
 
