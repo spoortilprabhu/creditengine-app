@@ -129,13 +129,13 @@ When a Manager adds a car loan for CRN-UK-00042 (Sarah Chen, £52k salary):
 ⑨ UI updates the score ring to 741 (Good band), loan badge shows REVIEW
 ```
 
-## **User Interface**  ![][image2] 
+## **User Interface**  ![](./images/Image2.png)
 
-![][image3]
+![](./images/Image3.png)
 
-![][image4]
+![](./images/Image4.png)
 
-![][image5]
+![](./images/Image5.png)
 
 ## **Prerequisites**
 
