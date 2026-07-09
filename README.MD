@@ -62,7 +62,6 @@ credit-engine-v2/
    │   ├── App.jsx                       Platform + Developer persona UI
    │   └── main.jsx
    ├── package.json
-   ├── vite.config.js                    Proxy /api to localhost:8080
    └── index.html
 ```
 
